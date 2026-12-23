@@ -200,18 +200,6 @@ AgroVision/
 - [ ] Local-crop datasets (rice, wheat, cotton) and farmer-collected field photos
 - [ ] Fine-tuning (LoRA) on field data, regional languages, offline mobile app
 
-## Team
-
-Built as a B.Tech CSE (AI) major project at **Parul University, Vadodara**.
-
-| Name |
-|---|
-| Kevin Patel |
-| Himanshu Bhati |
-| Manas Patel |
-
-**Mentor:** Dr. Vinod Patidar
-
 ## Acknowledgements
 
 [PlantVillage](https://github.com/spMohanty/PlantVillage-Dataset) and [PlantDoc](https://github.com/pratikkayal/PlantDoc-Dataset) datasets · [DINOv2](https://github.com/facebookresearch/dinov2) by Meta AI · Check each dataset's licence before any commercial use.
